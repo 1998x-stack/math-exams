@@ -26,6 +26,13 @@ A97-小学数学（沪教版五四制）/
 *.tmp
 *.temp
 
+# 下载 / 网盘同步临时文件
+*.downloading
+*.baiduyun.*
+*.crdownload
+*.part
+*.partial
+
 # 其他临时文件
 *.swp
 *~
