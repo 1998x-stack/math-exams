@@ -1,0 +1,173 @@
+{
+  "job_id": "T01-grade11-4b6d774",
+  "batch": "002",
+  "source_commit": "4b6d774cee09b8a6ae4ceae53d4bd6d4a9df468c",
+  "source_tree": "f7054ef055acb6278e8c232dba028c45b9e956ae",
+  "parser": "prototype-pdf-linear-cmap",
+  "records": [
+    {
+      "path": "高二上数学/2025-2026学年/数学卷｜曹杨二中25-26学年第一学期高二期末考/数学卷｜曹杨二中25-26学年第一学期高二期末考.pdf",
+      "blob_sha": "383798194f7f02a37eaf299543961826c12e4b03",
+      "bytes": 204911,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 2127,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [
+        2,
+        5,
+        8,
+        9,
+        16,
+        18
+      ],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2025-2026学年/数学卷｜南汇中学25-26学年第一学期高二期末考/数学卷｜南汇中学25-26学年第一学期高二期末考.pdf",
+      "blob_sha": "797a422423e27e0f8b17a112e9fa49bda6703cd7",
+      "bytes": 285152,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 1890,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [
+        4,
+        5,
+        8,
+        12,
+        15,
+        21
+      ],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2023学年/数学卷｜延安中学23-24学年第一学期高二期末考/数学卷｜延安中学23-24学年第一学期高二期末考.pdf",
+      "blob_sha": "33f63426593c8ba6a15560e47ac2eb98745764f5",
+      "bytes": 289207,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 1926,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2025-2026学年/数学卷｜市北中学25-26学年第一学期高二期末考/数学卷｜市北中学25-26学年第一学期高二期末考.pdf",
+      "blob_sha": "cb576f44c559df212449505368fe1c9ec11b70ea",
+      "bytes": 318115,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 2040,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2024-2025学年/数学卷｜吴淞中学24-25学年第一学期高二10月考/数学卷｜吴淞中学24-25学年第一学期高二10月考.pdf",
+      "blob_sha": "5f09c5e08b86e803ae491043b2b3845b1eca5c33",
+      "bytes": 326979,
+      "pages": 4,
+      "parsed_page_streams": 4,
+      "text_chars": 1349,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [
+        1,
+        5,
+        9,
+        11,
+        13
+      ],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2024-2025学年/数学卷｜进才中学24-25学年第一学期高二期中考/数学卷｜进才中学24-25学年第一学期高二期中考.pdf",
+      "blob_sha": "f0b38dc875fb97b2474b2a398629e9260de4a4a0",
+      "bytes": 344604,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 1987,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2024-2025学年/数学卷｜华师大二附中24-25学年第一学期高二9月练/数学卷｜华师大二附中24-25学年第一学期高二9月练.pdf",
+      "blob_sha": "9027ddce83fae93d6bc2b55d4ae0fce011788d48",
+      "bytes": 359976,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 1256,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2025-2026学年/数学A卷｜复旦附中25-26学年第一学期高二期末考/数学A卷｜复旦附中25-26学年第一学期高二期末考.pdf",
+      "blob_sha": "026794b6ec26303c97692e1ef981d7b9bc24d72a",
+      "bytes": 362980,
+      "pages": 4,
+      "parsed_page_streams": 4,
+      "text_chars": 2598,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [
+        1,
+        4,
+        6,
+        7,
+        12
+      ],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2024-2025学年/数学卷｜北郊高级中学24-25学年第一学期高二期中考/数学卷｜北郊高级中学24-25学年第一学期高二期中考.pdf",
+      "blob_sha": "40ca61966e36aac68780ea1b46432449f9c6f8a6",
+      "bytes": 366481,
+      "pages": 4,
+      "parsed_page_streams": 4,
+      "text_chars": 2095,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    },
+    {
+      "path": "高二上数学/2025-2026学年/数学卷｜闵行中学25-26学年第一学期高二期末考/数学卷｜闵行中学25-26学年第一学期高二期末考.pdf",
+      "blob_sha": "e4241c8116836112b09bd6e229f7dd3cd6691ce5",
+      "bytes": 374672,
+      "pages": 3,
+      "parsed_page_streams": 3,
+      "text_chars": 2022,
+      "status": "needs_review",
+      "attempts": 1,
+      "candidate_question_numbers": [],
+      "body_complete": false,
+      "reason": "Linear glyph extraction only; formula layout and image coverage unverified; no-hit not exclusion"
+    }
+  ],
+  "summary": {
+    "target": 10,
+    "needs_review": 10,
+    "completed": 0,
+    "failed": 0,
+    "candidates": 22,
+    "verified": 0
+  }
+}
